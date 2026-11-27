@@ -1,0 +1,8 @@
+{
+  "name": "Samurai Trading",
+  "description": "Samurai Ultimate AI Trading Platform with market analytics, paper portfolio, and modular integration architecture.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
